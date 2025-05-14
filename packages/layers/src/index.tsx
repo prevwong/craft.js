@@ -20,3 +20,5 @@ export const Layers = ({ ...options }: LayersProps) => {
     </LayerManagerProvider>
   );
 };
+
+export { LayerContextProvider, LayerManagerProvider };
