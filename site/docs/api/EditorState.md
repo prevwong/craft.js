@@ -22,7 +22,7 @@ import {API, Badge} from "@site/src/components";
     ["enabled?", "boolean", "Optional. If set to false, all editing capabilities will be disabled"],
     ["indicator", "Object", [
       ["success", "String", "Color to use when the user hovers over a droppable location"],
-      ["error", "String", "Color to use when the usre hovers over a non-droppable location"],
+      ["error", "String", "Color to use when the user hovers over a non-droppable location"],
       ["transition", "string", "CSS transition to use for when the Indicator moves around"],
       ["thickness", "number", "Thickness of the Indicator"]
     ]],

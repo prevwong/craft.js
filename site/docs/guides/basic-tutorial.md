@@ -551,7 +551,7 @@ export default function App() {
 ### Implementing the Toolbox
 Let's go back to our Toolbox component and modify it so that dragging those buttons into the editor will create new instances of the user components they represent. Just as `useNode` provides methods and information related to a specific `Node`, `useEditor` specifies methods and information related to the entire editor's state.
 
-The `useEditor` also provides `connectors`; the one we are interested in right now is `create` which attaches a drag handler to the  DOM specified in its first argument and creates the element specified in its second arguement.
+The `useEditor` also provides `connectors`; the one we are interested in right now is `create` which attaches a drag handler to the  DOM specified in its first argument and creates the element specified in its second argument.
 
 ```jsx {20,23,26,29}
 // components/Toolbox.js
@@ -790,7 +790,7 @@ const ButtonSettings = () => {
         <RadioGroup defaultValue={props.color} onChange={(e) => setProp(props => props.color = e.target.value )}>
           <FormControlLabel label="Default" value="default" control={<Radio size="small" color="default" />} />
           <FormControlLabel label="Primary" value="primary" control={<Radio size="small" color="primary" />} />
-          <FormControlLabel label="Seconday" value="secondary" control={<Radio size="small" color="primary" />} />
+          <FormControlLabel label="Secondary" value="secondary" control={<Radio size="small" color="primary" />} />
         </RadioGroup>
       </FormControl>
     </div>
@@ -855,7 +855,7 @@ Card.craft = {
 #### Setting default props
 Setting default props is not strictly necessary. However, it is helpful if we wish to access the component's props via its corresponding `Node`, like what we did in the `settings` related component above.
 
-For instance, if a Text component is rendered as `<Text text="Hi" />`, we would get a null value when we try to retrieve the `fontSize` prop via its `Node`. An easy way to solve this is to explicity define each User Component's `props`:
+For instance, if a Text component is rendered as `<Text text="Hi" />`, we would get a null value when we try to retrieve the `fontSize` prop via its `Node`. An easy way to solve this is to explicitly define each User Component's `props`:
 
 ```jsx
 // components/user/Text.js
