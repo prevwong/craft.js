@@ -474,7 +474,13 @@ class Watcher<S> {
   }
 
   notify() {
-    this.subscribers.forEach((subscriber) => subscriber.collect());
+    // Loop over a copy: a subscriber can unsubscribe while this runs (e.g. a component unmounting
+    // during a synchronous render), and splicing the live array would skip the next subscriber.
+    this.subscribers.slice().forEach((subscriber) => {
+      if (this.subscribers.includes(subscriber)) {
+        subscriber.collect();
+      }
+    });
   }
 }
 
