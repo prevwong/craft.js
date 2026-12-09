@@ -256,7 +256,7 @@ const App  = () => {
 ### isLinkedNode
 <Badge type="function" noMargin={true} />
 
-Check if a given Node is linked to the parent Node via an arbitary id
+Check if a given Node is linked to the parent Node via an arbitrary id
 
 #### Returns
 <API items={[
@@ -432,7 +432,7 @@ const Container = () => {
           <h2>Hi</h2> // false
         </Element>
       </Element>
-      <Element id="seconday"> // false
+      <Element id="secondary"> // false
         <h2>Hi</h2> // false
         <Element> // false
           <h2>Hi</h2> // false
